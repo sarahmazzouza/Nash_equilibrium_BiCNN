@@ -1,0 +1,6 @@
+niveau,jeu,eps,nb_eq_enum,opt_ok,opt_egal_un_eq_enum
+1,pile_ou_face,0.0,1,True,True
+1,pierre_feuille_ciseaux,0.0,1,True,True
+1,bataille_des_sexes,0.0,3,True,True
+1,dilemme_du_prisonnier,0.0,1,True,True
+1,shapley,0.0,1,True,True

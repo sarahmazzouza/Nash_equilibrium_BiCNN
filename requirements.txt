@@ -1,0 +1,5 @@
+numpy
+nashpy
+pytest
+torch
+matplotlib

@@ -1,0 +1,6 @@
+Modèle BiCNN : regret  ·  graine 2026
+Duel · BiCNN brut           y = [0.346 0.337 0.318]  ε = 7.17e-02
+Duel · BiCNN + optimiseur   y = [0.333 0.333 0.333]  ε = 2.77e-18
+Duel · Machine naïve        y = [0.6 0.2 0.2]  ε = 4.90e-01
+Arène 10×10 · Départ au hasard             équilibre exact à l'itération : 336
+Arène 10×10 · Départ soufflé par le BiCNN  équilibre exact à l'itération : 1

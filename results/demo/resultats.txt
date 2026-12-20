@@ -1,0 +1,17 @@
+Modèle BiCNN : regret
+
+Duel pierre-feuille-ciseaux
+  BiCNN brut             y = [0.347 0.341 0.312]   eps = 4.17e-02
+  BiCNN + optimiseur     y = [0.333 0.333 0.333]   eps = 2.77e-18
+  Machine naïve          y = [0.6 0.2 0.2]   eps = 4.90e-01
+
+Jeu 10x10 (graine 1)
+  méthode                   eps-Nash    temps / itérations
+  BiCNN seul                2.79e-01               1.14 ms
+  Lemke-Howson              2.22e-16               2.17 ms
+  optimiseur (hasard)       1.11e-16                 90 it
+  optimiseur (BiCNN)        0.00e+00                 15 it
+
+Benchmark (jeux 7x7 à 10x10, un seul départ)
+  départ au hasard      succès 39.0 %   temps médian 5915 ms
+  départ BiCNN          succès 69.0 %   temps médian 98 ms
